@@ -1,0 +1,41 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Qt generated files
+moc_*.cpp
+moc_*.h
+ui_*.h
+*.moc
+qrc_*.cpp
+*.qrc.depends
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qmake.stash
+*.qmake.cache
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*~
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+*.orig
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+

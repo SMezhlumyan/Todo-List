@@ -1,0 +1,7 @@
+add_task -name {Task 1}
+add_task -name {Task 2}
+add_task -name {Task 3}
+add_task -name {Task 4}
+complete_task -name {Task 2}
+list_tasks
+
